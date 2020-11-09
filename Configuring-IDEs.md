@@ -36,3 +36,8 @@ Integrated development environments (IDEs)
 # JupyterLab
 - JupyterLab is a web-based IDE from Project Jupyter and the open source community
 - This expands on the Jupyter Notebook web application featuring inline code and outputs which expands on the IPython shell
+
+
+***
+
+# RStudio
